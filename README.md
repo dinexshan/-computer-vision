@@ -1,0 +1,1 @@
+Computer Vision enables machines to interpret and process visual information from images or videos. This project uses OpenCV and MediaPipe to detect hands and count fingers in real time through a webcam. It demonstrates object detection, landmark tracking, and gesture recognition, making it ideal for AI and human-computer interaction applications.
